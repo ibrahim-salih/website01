@@ -1,0 +1,38 @@
+<?php
+
+return [
+    /*en*/
+    'mobile' => 'Mobile',
+    'watsapp' => 'Watsapp',
+    'facebook' => 'Facebook',
+    'twitter' => 'Twitter',
+    'linkdn' => 'Linkdn',
+    'google' => 'Google',
+    'youtube' => 'Youtube',
+    'instagram' => 'Instagram',
+    'l-p-title' => 'Login Page - Ecommerce Admin',
+    'l-p' => 'Login To Dashboard',
+    'ltcp' => 'Log in to the control panel',
+    'your email' => 'Your Email',
+    'email' => 'Email',
+    'P-your email' => 'Please enter your email.',
+    'P-your password' => 'Please enter valid passwords.',
+    'ms' => 'MinySoft Admin',
+    'C-ms' => 'MinySoft',
+    'ms-com' => 'minysoft-eg',
+    'rights' => 'All rights reserved',
+    'Copyright' => 'Copyright',
+    'year' => '2021',
+    'hcw' => 'Hand-crafted & Made with',
+    'your password' => 'Enter Password',
+    're me' => 'Remember me',
+
+    'btn login' => 'Login',
+    'newpassword' => 'New Password',
+    'forget' => 'Forgot Password?',
+    'rememberMe' => 'Remember Me',
+    'reset' => 'Reset Password',
+    'emailex' => 'Email is valid',
+    'emailnotex' => 'Invalid email',
+    'checknewpassword' => 'Please check your email for a new password.',
+];

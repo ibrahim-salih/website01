@@ -1,0 +1,597 @@
+$flaticon_moxes-font: "flaticon_moxes";
+
+@font-face {
+    font-family: $flaticon_moxes-font;
+    src: url("./flaticon_moxes.woff2?e48d53b300715f8542ff7567f438f78c") format("woff2"),
+url("./flaticon_moxes.woff?e48d53b300715f8542ff7567f438f78c") format("woff"),
+url("./flaticon_moxes.eot?e48d53b300715f8542ff7567f438f78c#iefix") format("embedded-opentype"),
+url("./flaticon_moxes.ttf?e48d53b300715f8542ff7567f438f78c") format("truetype"),
+url("./flaticon_moxes.svg?e48d53b300715f8542ff7567f438f78c#flaticon_moxes") format("svg");
+}
+
+i[class^="flaticon-"]:before, i[class*=" flaticon-"]:before {
+    font-family: flaticon_moxes !important;
+    font-style: normal;
+    font-weight: normal !important;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+$flaticon_moxes-map: (
+    "menu": "\f101",
+    "menu-1": "\f102",
+    "menu-2": "\f103",
+    "close": "\f104",
+    "close-1": "\f105",
+    "mail": "\f106",
+    "app": "\f107",
+    "search": "\f108",
+    "telephone": "\f109",
+    "left-arrow": "\f10a",
+    "right-quotation-mark": "\f10b",
+    "arrow-down-sign-to-navigate": "\f10c",
+    "remote-control-fast-forward-button": "\f10d",
+    "microphone": "\f10e",
+    "place": "\f10f",
+    "arrow": "\f110",
+    "arrows": "\f111",
+    "play-button": "\f112",
+    "right-arrow": "\f113",
+    "checked": "\f114",
+    "placeholder": "\f115",
+    "star": "\f116",
+    "instagram": "\f117",
+    "twitter": "\f118",
+    "facebook": "\f119",
+    "facebook-1": "\f11a",
+    "whatsapp": "\f11b",
+    "whatsapp-1": "\f11c",
+    "tik-tok": "\f11d",
+    "facebook-2": "\f11e",
+    "linkedin": "\f11f",
+    "linkedin-1": "\f120",
+    "viber": "\f121",
+    "snapchat": "\f122",
+    "snapchat-1": "\f123",
+    "quality": "\f124",
+    "share": "\f125",
+    "send": "\f126",
+    "write": "\f127",
+    "maps-and-flags": "\f128",
+    "placeholder-1": "\f129",
+    "email": "\f12a",
+    "phone-call": "\f12b",
+    "open": "\f12c",
+    "location": "\f12d",
+    "shopping-cart": "\f12e",
+    "shopping-bag": "\f12f",
+    "shopping-bag-1": "\f130",
+    "shopping-cart-1": "\f131",
+    "check-mark": "\f132",
+    "check": "\f133",
+    "arrow-up": "\f134",
+    "swirly-scribbled-arrow": "\f135",
+    "minus": "\f136",
+    "plus": "\f137",
+    "customer-service": "\f138",
+    "leaf": "\f139",
+    "user": "\f13a",
+    "comment": "\f13b",
+    "bubble-chat": "\f13c",
+    "next": "\f13d",
+    "left-chevron": "\f13e",
+    "chevron": "\f13f",
+    "search-1": "\f140",
+    "solutions": "\f141",
+    "it-systems": "\f142",
+    "infrastructure": "\f143",
+    "coding": "\f144",
+    "development": "\f145",
+    "connection": "\f146",
+    "data": "\f147",
+    "product-design": "\f148",
+    "digital": "\f149",
+    "algorithm": "\f14a",
+    "product-design-1": "\f14b",
+    "television": "\f14c",
+    "internet-of-things": "\f14d",
+    "android": "\f14e",
+    "web": "\f14f",
+    "apple-logo": "\f150",
+    "rocket": "\f151",
+    "information-technology": "\f152",
+    "it-department": "\f153",
+    "it-service": "\f154",
+    "technical-support": "\f155",
+    "customer-service-1": "\f156",
+    "software": "\f157",
+    "settings": "\f158",
+    "consultant": "\f159",
+    "digital-platform": "\f15a",
+    "shopping-cart-2": "\f15b",
+    "seo": "\f15c",
+    "seo-1": "\f15d",
+    "seo-2": "\f15e",
+    "seo-3": "\f15f",
+    "seo-4": "\f160",
+    "seo-5": "\f161",
+    "technical-support-1": "\f162",
+    "search-engine-optimisation": "\f163",
+    "seo-6": "\f164",
+    "search-engine": "\f165",
+    "boost": "\f166",
+    "target": "\f167",
+    "rocket-1": "\f168",
+    "growth": "\f169",
+    "coding-1": "\f16a",
+    "self-development": "\f16b",
+    "success": "\f16c",
+    "skill-development": "\f16d",
+    "logical-thinking": "\f16e",
+    "world-wide-web": "\f16f",
+    "data-1": "\f170",
+    "software-1": "\f171",
+    "supply-chain": "\f172",
+    "layers": "\f173",
+    "product-development": "\f174",
+    "api": "\f175",
+    "software-2": "\f176",
+    "web-development": "\f177",
+    "strategy": "\f178",
+    "coding-2": "\f179",
+    "backend-coding": "\f17a",
+    "web-designing": "\f17b",
+    "app-1": "\f17c",
+    "intersect": "\f17d",
+    "world": "\f17e",
+    "smile": "\f17f",
+    "statistics": "\f180",
+    "chat": "\f181",
+    "chat-1": "\f182",
+    "text": "\f183",
+    "seo-7": "\f184",
+    "seo-8": "\f185",
+    "startup": "\f186",
+    "web-page": "\f187",
+    "development-1": "\f188",
+    "local": "\f189",
+    "chart": "\f18a",
+    "bar-chart": "\f18b",
+    "line-chart": "\f18c",
+    "growth-1": "\f18d",
+    "statistics-1": "\f18e",
+    "increase": "\f18f",
+);
+
+.flaticon-menu:before {
+    content: map-get($flaticon_moxes-map, "menu");
+}
+.flaticon-menu-1:before {
+    content: map-get($flaticon_moxes-map, "menu-1");
+}
+.flaticon-menu-2:before {
+    content: map-get($flaticon_moxes-map, "menu-2");
+}
+.flaticon-close:before {
+    content: map-get($flaticon_moxes-map, "close");
+}
+.flaticon-close-1:before {
+    content: map-get($flaticon_moxes-map, "close-1");
+}
+.flaticon-mail:before {
+    content: map-get($flaticon_moxes-map, "mail");
+}
+.flaticon-app:before {
+    content: map-get($flaticon_moxes-map, "app");
+}
+.flaticon-search:before {
+    content: map-get($flaticon_moxes-map, "search");
+}
+.flaticon-telephone:before {
+    content: map-get($flaticon_moxes-map, "telephone");
+}
+.flaticon-left-arrow:before {
+    content: map-get($flaticon_moxes-map, "left-arrow");
+}
+.flaticon-right-quotation-mark:before {
+    content: map-get($flaticon_moxes-map, "right-quotation-mark");
+}
+.flaticon-arrow-down-sign-to-navigate:before {
+    content: map-get($flaticon_moxes-map, "arrow-down-sign-to-navigate");
+}
+.flaticon-remote-control-fast-forward-button:before {
+    content: map-get($flaticon_moxes-map, "remote-control-fast-forward-button");
+}
+.flaticon-microphone:before {
+    content: map-get($flaticon_moxes-map, "microphone");
+}
+.flaticon-place:before {
+    content: map-get($flaticon_moxes-map, "place");
+}
+.flaticon-arrow:before {
+    content: map-get($flaticon_moxes-map, "arrow");
+}
+.flaticon-arrows:before {
+    content: map-get($flaticon_moxes-map, "arrows");
+}
+.flaticon-play-button:before {
+    content: map-get($flaticon_moxes-map, "play-button");
+}
+.flaticon-right-arrow:before {
+    content: map-get($flaticon_moxes-map, "right-arrow");
+}
+.flaticon-checked:before {
+    content: map-get($flaticon_moxes-map, "checked");
+}
+.flaticon-placeholder:before {
+    content: map-get($flaticon_moxes-map, "placeholder");
+}
+.flaticon-star:before {
+    content: map-get($flaticon_moxes-map, "star");
+}
+.flaticon-instagram:before {
+    content: map-get($flaticon_moxes-map, "instagram");
+}
+.flaticon-twitter:before {
+    content: map-get($flaticon_moxes-map, "twitter");
+}
+.flaticon-facebook:before {
+    content: map-get($flaticon_moxes-map, "facebook");
+}
+.flaticon-facebook-1:before {
+    content: map-get($flaticon_moxes-map, "facebook-1");
+}
+.flaticon-whatsapp:before {
+    content: map-get($flaticon_moxes-map, "whatsapp");
+}
+.flaticon-whatsapp-1:before {
+    content: map-get($flaticon_moxes-map, "whatsapp-1");
+}
+.flaticon-tik-tok:before {
+    content: map-get($flaticon_moxes-map, "tik-tok");
+}
+.flaticon-facebook-2:before {
+    content: map-get($flaticon_moxes-map, "facebook-2");
+}
+.flaticon-linkedin:before {
+    content: map-get($flaticon_moxes-map, "linkedin");
+}
+.flaticon-linkedin-1:before {
+    content: map-get($flaticon_moxes-map, "linkedin-1");
+}
+.flaticon-viber:before {
+    content: map-get($flaticon_moxes-map, "viber");
+}
+.flaticon-snapchat:before {
+    content: map-get($flaticon_moxes-map, "snapchat");
+}
+.flaticon-snapchat-1:before {
+    content: map-get($flaticon_moxes-map, "snapchat-1");
+}
+.flaticon-quality:before {
+    content: map-get($flaticon_moxes-map, "quality");
+}
+.flaticon-share:before {
+    content: map-get($flaticon_moxes-map, "share");
+}
+.flaticon-send:before {
+    content: map-get($flaticon_moxes-map, "send");
+}
+.flaticon-write:before {
+    content: map-get($flaticon_moxes-map, "write");
+}
+.flaticon-maps-and-flags:before {
+    content: map-get($flaticon_moxes-map, "maps-and-flags");
+}
+.flaticon-placeholder-1:before {
+    content: map-get($flaticon_moxes-map, "placeholder-1");
+}
+.flaticon-email:before {
+    content: map-get($flaticon_moxes-map, "email");
+}
+.flaticon-phone-call:before {
+    content: map-get($flaticon_moxes-map, "phone-call");
+}
+.flaticon-open:before {
+    content: map-get($flaticon_moxes-map, "open");
+}
+.flaticon-location:before {
+    content: map-get($flaticon_moxes-map, "location");
+}
+.flaticon-shopping-cart:before {
+    content: map-get($flaticon_moxes-map, "shopping-cart");
+}
+.flaticon-shopping-bag:before {
+    content: map-get($flaticon_moxes-map, "shopping-bag");
+}
+.flaticon-shopping-bag-1:before {
+    content: map-get($flaticon_moxes-map, "shopping-bag-1");
+}
+.flaticon-shopping-cart-1:before {
+    content: map-get($flaticon_moxes-map, "shopping-cart-1");
+}
+.flaticon-check-mark:before {
+    content: map-get($flaticon_moxes-map, "check-mark");
+}
+.flaticon-check:before {
+    content: map-get($flaticon_moxes-map, "check");
+}
+.flaticon-arrow-up:before {
+    content: map-get($flaticon_moxes-map, "arrow-up");
+}
+.flaticon-swirly-scribbled-arrow:before {
+    content: map-get($flaticon_moxes-map, "swirly-scribbled-arrow");
+}
+.flaticon-minus:before {
+    content: map-get($flaticon_moxes-map, "minus");
+}
+.flaticon-plus:before {
+    content: map-get($flaticon_moxes-map, "plus");
+}
+.flaticon-customer-service:before {
+    content: map-get($flaticon_moxes-map, "customer-service");
+}
+.flaticon-leaf:before {
+    content: map-get($flaticon_moxes-map, "leaf");
+}
+.flaticon-user:before {
+    content: map-get($flaticon_moxes-map, "user");
+}
+.flaticon-comment:before {
+    content: map-get($flaticon_moxes-map, "comment");
+}
+.flaticon-bubble-chat:before {
+    content: map-get($flaticon_moxes-map, "bubble-chat");
+}
+.flaticon-next:before {
+    content: map-get($flaticon_moxes-map, "next");
+}
+.flaticon-left-chevron:before {
+    content: map-get($flaticon_moxes-map, "left-chevron");
+}
+.flaticon-chevron:before {
+    content: map-get($flaticon_moxes-map, "chevron");
+}
+.flaticon-search-1:before {
+    content: map-get($flaticon_moxes-map, "search-1");
+}
+.flaticon-solutions:before {
+    content: map-get($flaticon_moxes-map, "solutions");
+}
+.flaticon-it-systems:before {
+    content: map-get($flaticon_moxes-map, "it-systems");
+}
+.flaticon-infrastructure:before {
+    content: map-get($flaticon_moxes-map, "infrastructure");
+}
+.flaticon-coding:before {
+    content: map-get($flaticon_moxes-map, "coding");
+}
+.flaticon-development:before {
+    content: map-get($flaticon_moxes-map, "development");
+}
+.flaticon-connection:before {
+    content: map-get($flaticon_moxes-map, "connection");
+}
+.flaticon-data:before {
+    content: map-get($flaticon_moxes-map, "data");
+}
+.flaticon-product-design:before {
+    content: map-get($flaticon_moxes-map, "product-design");
+}
+.flaticon-digital:before {
+    content: map-get($flaticon_moxes-map, "digital");
+}
+.flaticon-algorithm:before {
+    content: map-get($flaticon_moxes-map, "algorithm");
+}
+.flaticon-product-design-1:before {
+    content: map-get($flaticon_moxes-map, "product-design-1");
+}
+.flaticon-television:before {
+    content: map-get($flaticon_moxes-map, "television");
+}
+.flaticon-internet-of-things:before {
+    content: map-get($flaticon_moxes-map, "internet-of-things");
+}
+.flaticon-android:before {
+    content: map-get($flaticon_moxes-map, "android");
+}
+.flaticon-web:before {
+    content: map-get($flaticon_moxes-map, "web");
+}
+.flaticon-apple-logo:before {
+    content: map-get($flaticon_moxes-map, "apple-logo");
+}
+.flaticon-rocket:before {
+    content: map-get($flaticon_moxes-map, "rocket");
+}
+.flaticon-information-technology:before {
+    content: map-get($flaticon_moxes-map, "information-technology");
+}
+.flaticon-it-department:before {
+    content: map-get($flaticon_moxes-map, "it-department");
+}
+.flaticon-it-service:before {
+    content: map-get($flaticon_moxes-map, "it-service");
+}
+.flaticon-technical-support:before {
+    content: map-get($flaticon_moxes-map, "technical-support");
+}
+.flaticon-customer-service-1:before {
+    content: map-get($flaticon_moxes-map, "customer-service-1");
+}
+.flaticon-software:before {
+    content: map-get($flaticon_moxes-map, "software");
+}
+.flaticon-settings:before {
+    content: map-get($flaticon_moxes-map, "settings");
+}
+.flaticon-consultant:before {
+    content: map-get($flaticon_moxes-map, "consultant");
+}
+.flaticon-digital-platform:before {
+    content: map-get($flaticon_moxes-map, "digital-platform");
+}
+.flaticon-shopping-cart-2:before {
+    content: map-get($flaticon_moxes-map, "shopping-cart-2");
+}
+.flaticon-seo:before {
+    content: map-get($flaticon_moxes-map, "seo");
+}
+.flaticon-seo-1:before {
+    content: map-get($flaticon_moxes-map, "seo-1");
+}
+.flaticon-seo-2:before {
+    content: map-get($flaticon_moxes-map, "seo-2");
+}
+.flaticon-seo-3:before {
+    content: map-get($flaticon_moxes-map, "seo-3");
+}
+.flaticon-seo-4:before {
+    content: map-get($flaticon_moxes-map, "seo-4");
+}
+.flaticon-seo-5:before {
+    content: map-get($flaticon_moxes-map, "seo-5");
+}
+.flaticon-technical-support-1:before {
+    content: map-get($flaticon_moxes-map, "technical-support-1");
+}
+.flaticon-search-engine-optimisation:before {
+    content: map-get($flaticon_moxes-map, "search-engine-optimisation");
+}
+.flaticon-seo-6:before {
+    content: map-get($flaticon_moxes-map, "seo-6");
+}
+.flaticon-search-engine:before {
+    content: map-get($flaticon_moxes-map, "search-engine");
+}
+.flaticon-boost:before {
+    content: map-get($flaticon_moxes-map, "boost");
+}
+.flaticon-target:before {
+    content: map-get($flaticon_moxes-map, "target");
+}
+.flaticon-rocket-1:before {
+    content: map-get($flaticon_moxes-map, "rocket-1");
+}
+.flaticon-growth:before {
+    content: map-get($flaticon_moxes-map, "growth");
+}
+.flaticon-coding-1:before {
+    content: map-get($flaticon_moxes-map, "coding-1");
+}
+.flaticon-self-development:before {
+    content: map-get($flaticon_moxes-map, "self-development");
+}
+.flaticon-success:before {
+    content: map-get($flaticon_moxes-map, "success");
+}
+.flaticon-skill-development:before {
+    content: map-get($flaticon_moxes-map, "skill-development");
+}
+.flaticon-logical-thinking:before {
+    content: map-get($flaticon_moxes-map, "logical-thinking");
+}
+.flaticon-world-wide-web:before {
+    content: map-get($flaticon_moxes-map, "world-wide-web");
+}
+.flaticon-data-1:before {
+    content: map-get($flaticon_moxes-map, "data-1");
+}
+.flaticon-software-1:before {
+    content: map-get($flaticon_moxes-map, "software-1");
+}
+.flaticon-supply-chain:before {
+    content: map-get($flaticon_moxes-map, "supply-chain");
+}
+.flaticon-layers:before {
+    content: map-get($flaticon_moxes-map, "layers");
+}
+.flaticon-product-development:before {
+    content: map-get($flaticon_moxes-map, "product-development");
+}
+.flaticon-api:before {
+    content: map-get($flaticon_moxes-map, "api");
+}
+.flaticon-software-2:before {
+    content: map-get($flaticon_moxes-map, "software-2");
+}
+.flaticon-web-development:before {
+    content: map-get($flaticon_moxes-map, "web-development");
+}
+.flaticon-strategy:before {
+    content: map-get($flaticon_moxes-map, "strategy");
+}
+.flaticon-coding-2:before {
+    content: map-get($flaticon_moxes-map, "coding-2");
+}
+.flaticon-backend-coding:before {
+    content: map-get($flaticon_moxes-map, "backend-coding");
+}
+.flaticon-web-designing:before {
+    content: map-get($flaticon_moxes-map, "web-designing");
+}
+.flaticon-app-1:before {
+    content: map-get($flaticon_moxes-map, "app-1");
+}
+.flaticon-intersect:before {
+    content: map-get($flaticon_moxes-map, "intersect");
+}
+.flaticon-world:before {
+    content: map-get($flaticon_moxes-map, "world");
+}
+.flaticon-smile:before {
+    content: map-get($flaticon_moxes-map, "smile");
+}
+.flaticon-statistics:before {
+    content: map-get($flaticon_moxes-map, "statistics");
+}
+.flaticon-chat:before {
+    content: map-get($flaticon_moxes-map, "chat");
+}
+.flaticon-chat-1:before {
+    content: map-get($flaticon_moxes-map, "chat-1");
+}
+.flaticon-text:before {
+    content: map-get($flaticon_moxes-map, "text");
+}
+.flaticon-seo-7:before {
+    content: map-get($flaticon_moxes-map, "seo-7");
+}
+.flaticon-seo-8:before {
+    content: map-get($flaticon_moxes-map, "seo-8");
+}
+.flaticon-startup:before {
+    content: map-get($flaticon_moxes-map, "startup");
+}
+.flaticon-web-page:before {
+    content: map-get($flaticon_moxes-map, "web-page");
+}
+.flaticon-development-1:before {
+    content: map-get($flaticon_moxes-map, "development-1");
+}
+.flaticon-local:before {
+    content: map-get($flaticon_moxes-map, "local");
+}
+.flaticon-chart:before {
+    content: map-get($flaticon_moxes-map, "chart");
+}
+.flaticon-bar-chart:before {
+    content: map-get($flaticon_moxes-map, "bar-chart");
+}
+.flaticon-line-chart:before {
+    content: map-get($flaticon_moxes-map, "line-chart");
+}
+.flaticon-growth-1:before {
+    content: map-get($flaticon_moxes-map, "growth-1");
+}
+.flaticon-statistics-1:before {
+    content: map-get($flaticon_moxes-map, "statistics-1");
+}
+.flaticon-increase:before {
+    content: map-get($flaticon_moxes-map, "increase");
+}

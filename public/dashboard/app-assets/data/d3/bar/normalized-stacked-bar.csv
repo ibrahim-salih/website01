@@ -1,0 +1,70 @@
+    // 'default'
+       && lk != 113                 // 'descending'
+       && lk != 118                 // 'div'
+       && lk != 122                 // 'else'
+       && lk != 123                 // 'empty'
+       && lk != 126                 // 'end'
+       && lk != 128                 // 'eq'
+       && lk != 131                 // 'except'
+       && lk != 137                 // 'for'
+       && lk != 146                 // 'ge'
+       && lk != 148                 // 'group'
+       && lk != 150                 // 'gt'
+       && lk != 151                 // 'idiv'
+       && lk != 160                 // 'instance'
+       && lk != 162                 // 'intersect'
+       && lk != 163                 // 'into'
+       && lk != 164                 // 'is'
+       && lk != 172                 // 'le'
+       && lk != 174                 // 'let'
+       && lk != 178                 // 'lt'
+       && lk != 180                 // 'mod'
+       && lk != 181                 // 'modify'
+       && lk != 186                 // 'ne'
+       && lk != 198                 // 'only'
+       && lk != 200                 // 'or'
+       && lk != 201                 // 'order'
+       && lk != 205                 // 'paragraphs'
+       && lk != 220                 // 'return'
+       && lk != 224                 // 'satisfies'
+       && lk != 232                 // 'sentences'
+       && lk != 236                 // 'stable'
+       && lk != 237                 // 'start'
+       && lk != 247                 // 'times'
+       && lk != 248                 // 'to'
+       && lk != 249                 // 'treat'
+       && lk != 254                 // 'union'
+       && lk != 266                 // 'where'
+       && lk != 270                 // 'with'
+       && lk != 273                 // 'words'
+       && lk != 279                 // '|'
+       && lk != 280                 // '||'
+       && lk != 281                 // '|}'
+       && lk != 282                 // '}'
+       && lk != 23578               // '!' '/'
+       && lk != 24090)              // '!' '//'
+      {
+        lk = memoized(3, e0);
+        if (lk == 0)
+        {
+          var b0A = b0; var e0A = e0; var l1A = l1;
+          var b1A = b1; var e1A = e1; var l2A = l2;
+          var b2A = b2; var e2A = e2;
+          try
+          {
+            switch (l1)
+            {
+            case 46:                // '/'
+              shiftT(46);           // '/'
+              break;
+            case 47:                // '//'
+              shiftT(47);           // '//'
+              break;
+            default:
+              shiftT(26);           // '!'
+            }
+            lookahead1W(265);       // Wildcard | EQName^Token | IntegerLiteral | DecimalLiteral | DoubleLiteral |
+            try_StepExpr();
+            lk = -1;
+          }
+  

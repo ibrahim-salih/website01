@@ -1,0 +1,38 @@
+<?php
+
+return [
+    /*ar*/
+    'categories' => 'Categories',
+    'active-categories' => 'Categories',
+    'trashed' => 'Trashed',
+    'p_category' => 'Parent Category',
+    'Add category' => 'Add category',
+    'Add msg' => 'Category added successfully',
+    'Edit category' => 'Edit category',
+    'Edit msg' => 'Category updated  successfully',
+    'category Name' => 'Category Name',
+    'category_discount' => 'Category Discount',
+    'category Name En' => 'Category English Name',
+    'category Name Ar' => 'Category Arabic Name',
+    'category Description' => 'Category English Description',
+    'category Description Ar' => 'Category Arabic Description',
+    'category Description En' => 'Category English Description',
+    'meta-k-ar' => 'Meta Arabic Keywords',
+    'meta-k-en' => 'Meta English Keywords',
+    'meta-d-ar' => 'Meta Arabic Description',
+    'meta-d-en' => 'Meta English Description',
+    'meta-t-ar' => 'Meta Arabic Title',
+    'meta-t-en' => 'Meta English Title',
+    'save' => 'Save',
+    'update' => 'Update',
+    'back' => 'Back',
+    'show' => 'Show',
+    'post Description Ar' => 'post Description Ar',
+
+    'root' => 'Root',
+    'image' => 'Image',
+    'category-image' => 'Category Image',
+    'v-image' => 'View Image',
+    'd-image' => 'Delete Image',
+    'dis-category' => 'Category Discount',
+];

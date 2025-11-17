@@ -1,0 +1,38 @@
+<?php
+
+return [
+    /*ar*/
+    'categories' => 'التصنيفات',
+    'active-categories' => 'التصنيفات',
+    'trashed' => ' المهملات',
+    'p_category' => 'التصنيف الرئيسى',
+    'Add category' => 'أضف تصنيف',
+    'Add msg' => ' التصنيف تم إضافته بنجاح',
+    'Edit category' => 'تحديث تصنيف',
+    'Edit msg' => 'تم تحديث التصنيف بنجاح',
+    'category Name' => 'اسم التصنيف',
+    'category_discount' => 'خصم التصنيف',
+    'category Name En' => 'اسم التصنيف ',
+    'category Name Ar' => 'اسم التصنيف ',
+    'category Description' => 'شرح التصنيف ',
+    'category Description Ar' => 'شرح التصنيف ',
+    'category Description En' => 'شرح التصنيف ',
+    'meta-k-ar' => 'كلمات ميتا ',
+    'meta-k-en' => 'كلمات ميتا ',
+    'meta-d-ar' => 'وصف ميتا ',
+    'meta-d-en' => 'وصف ميتا ',
+    'meta-t-ar' => 'ميتا عربي ',
+    'meta-t-en' => 'ميتا انجليزى ',
+    'delete' => 'حذف',
+    'save' => 'حفظ',
+    'update' => 'تحديث',
+    'back' => 'تراجع',
+    'show' => 'عرض',
+
+    'root' => 'رئيسى',
+    'category-image' => 'صورة التصنيف',
+    'image' => 'صورة',
+    'v-image' => 'مشاهدة الصورة',
+    'd-image' => 'حذف الصورة',
+    'dis-category' => 'خصم التصنيف',
+];
